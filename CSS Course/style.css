@@ -1,0 +1,23 @@
+h1 {
+  color: red;
+}
+
+.one {
+  color: blue;
+}
+
+.two {
+  color: green;
+}
+
+#three {
+  color: yellow;
+}
+
+#four {
+  color: purple;
+}
+
+* {
+  color: rgb(44, 194, 236);
+}

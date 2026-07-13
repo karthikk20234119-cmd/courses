@@ -1,0 +1,44 @@
+nav {
+  background-color: black;
+  color: white;
+  padding: 30px;
+  border-radius: 20px;
+  font-size: 20px;
+}
+li,
+ul,
+h1 {
+  display: inline-block;
+}
+ul {
+  margin-left: 60%;
+}
+
+input {
+  border-radius: 10px;
+  padding: 10px;
+  width: 60%;
+  margin-top: 40px;
+  margin-left: 300px;
+}
+
+img {
+  display: inline-block;
+  border-radius: 20px;
+  margin: 20px;
+  width: 420px;
+  height: 420px;
+  margin-left: 30px;
+  border: 5px solid skyblue;
+}
+
+.About {
+  text-align: center;
+}
+.contact-section {
+  background-color: black;
+  color: white;
+  border-radius: 20px;
+  padding: 5px;
+  text-align: center;
+}

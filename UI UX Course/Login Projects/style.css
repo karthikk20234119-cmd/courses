@@ -1,0 +1,91 @@
+.android-compact-1,
+.android-compact-1 * {
+  box-sizing: border-box;
+}
+.android-compact-1 {
+  background: #ffffff;
+  height: 917px;
+  position: relative;
+  overflow: hidden;
+}
+.rectangle-1 {
+  background: #f4aa24;
+  width: 401.6px;
+  height: 882.08px;
+  position: absolute;
+  right: 211.92px;
+  top: -137.5px;
+  transform-origin: 0 0;
+  transform: rotate(16.268deg) scale(1, 1);
+}
+.login {
+  color: #000000;
+  text-align: left;
+  font-family: "Inter-ExtraBold", sans-serif;
+  font-size: 40px;
+  font-weight: 800;
+  position: absolute;
+  left: 143px;
+  top: 273px;
+}
+.vector-1 {
+  width: 177.5px;
+  height: 0.98px;
+  position: absolute;
+  left: calc(50% - 90.5px);
+  top: 333px;
+  overflow: visible;
+}
+.username {
+  color: #000000;
+  text-align: left;
+  font-family: "Inter-ExtraBold", sans-serif;
+  font-size: 24px;
+  font-weight: 800;
+  position: absolute;
+  left: 67px;
+  top: 459px;
+}
+.password {
+  color: #000000;
+  text-align: left;
+  font-family: "Inter-ExtraBold", sans-serif;
+  font-size: 24px;
+  font-weight: 800;
+  position: absolute;
+  left: 67px;
+  top: 589px;
+}
+.vector-2 {
+  width: 290px;
+  height: 131px;
+  position: absolute;
+  left: 67px;
+  top: 488px;
+  overflow: visible;
+}
+.group-2 {
+  position: absolute;
+  inset: 0;
+}
+.login2 {
+  color: #0000ff;
+  text-align: left;
+  font-family: "Inter-ExtraBold", sans-serif;
+  font-size: 36px;
+  font-weight: 800;
+  position: absolute;
+  left: 154px;
+  top: 699px;
+  width: 114px;
+  height: 35px;
+}
+.group-1 {
+  opacity: 0.8;
+  height: auto;
+  position: absolute;
+  left: 116px;
+  top: 699.15px;
+  transform: translate(0px, -0.15px);
+  overflow: visible;
+}

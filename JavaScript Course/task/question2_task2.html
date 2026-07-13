@@ -1,0 +1,12 @@
+<button onclick="add()">Add</button>
+
+<div id="container"></div>
+
+<script>
+  var container = document.getElementById("container");
+  function add() {
+    var listitem = document.createElement("h1");
+    listitem.textContent = "Hello";
+    container.append(listitem);
+  }
+</script>
